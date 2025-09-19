@@ -1,0 +1,49 @@
+[
+  {
+    "task": "Finish homework",
+    "priority": "High",
+    "completed": false
+  },
+  {
+    "task": "Go for a 10 min walk",
+    "priority": "Medium",
+    "completed": true
+  },
+  {
+    "task": "Drink 8 glasses of water",
+    "priority": "Low",
+    "completed": false
+  },
+  {
+    "id": "69e8cbd6-0b3c-452c-be92-5dbcdc309b9c",
+    "title": "water plants",
+    "priority": "High",
+    "completed": false,
+    "habit": false,
+    "completions": []
+  },
+  {
+    "id": "7fef4fb7-ec00-4cf7-96e9-a5826839b3f8",
+    "title": "water",
+    "priority": "High",
+    "completed": false,
+    "habit": true,
+    "completions": []
+  },
+  {
+    "id": "30e304da-c641-4fac-b730-0dceba1e527b",
+    "title": "water",
+    "priority": "High",
+    "completed": false,
+    "habit": true,
+    "completions": []
+  },
+  {
+    "id": "fcc1e839-838b-45fa-aaf9-fb0fd10a6717",
+    "title": "f",
+    "priority": "High",
+    "completed": false,
+    "habit": false,
+    "completions": []
+  }
+]
